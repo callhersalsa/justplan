@@ -1,0 +1,71 @@
+chat_id,project_id,channel,timestamp,sender,message_type,message,reply_to_id
+C00001,PRJ001,CH-PRJ001-General,2026-04-07T08:12:00,Farah Singh,channel,"Hey team, just flagging — T00004 Site levels is still blocked. Survey crew hasn't confirmed access yet. This is going to push our structural set if we don't get clarity by EOW.",
+C00002,PRJ001,CH-PRJ001-General,2026-04-07T08:15:00,Lina Tan,channel,"Farah, who's the contact on the survey side? I can chase them directly if needed.",C00001
+C00003,PRJ001,CH-PRJ001-General,2026-04-07T08:22:00,Farah Singh,channel,"It's going through Grace Santos on the client side. Grace, can you escalate this today? We're at risk of missing the 21 Mar deadline — it's already overdue.",C00001
+C00004,PRJ001,CH-PRJ001-General,2026-04-07T08:35:00,Grace Santos,channel,On it. Will send a formal escalation this morning and copy in Maya. If no response by 3pm I'll call them directly.,C00003
+C00005,PRJ001,CH-PRJ001-General,2026-04-07T09:01:00,Maya Wong,channel,"Thanks Grace. Farah, in the meantime can you prep a provisional set so we're not blocked completely? Flag it as preliminary in the title block.",C00001
+C00006,PRJ001,CH-PRJ001-General,2026-04-07T09:14:00,Farah Singh,channel,Yeah I can do that. I'll start the provisional set today and flag T00004 as partially unblocked. Owner stays with me.,C00005
+C00007,PRJ001,CH-PRJ001-BIM,2026-04-08T10:05:00,Ivy Chung,channel,"Quick one — T00003 Model federation is due 5 Apr and it's still showing Not started. Ivy Santos, are you picking this up or is it on me?",
+C00008,PRJ001,CH-PRJ001-BIM,2026-04-08T10:18:00,Ivy Santos,channel,I thought you had it from last week's meeting? I already have T00002 Riser strategy and T00013 on my plate.,C00007
+C00009,PRJ001,CH-PRJ001-BIM,2026-04-08T10:25:00,Ivy Chung,channel,Ok that's unclear then. Can Chloe Lee clarify who was assigned in the last standup? I don't have notes from that session.,C00007
+C00010,PRJ001,CH-PRJ001-BIM,2026-04-08T10:40:00,Chloe Lee,channel,"From what I recall it was left open — no one was formally assigned. Ivy Chung, given your workload is lighter this week, can you take T00003? I'll update the tracker.",C00009
+C00011,PRJ001,CH-PRJ001-BIM,2026-04-08T10:44:00,Ivy Chung,channel,"Fine, I'll take it. New due date needs to be Apr 12 though — Apr 5 is already gone.",C00010
+C00012,PRJ001,CH-PRJ001-BIM,2026-04-08T10:46:00,Chloe Lee,channel,"Noted. I'll update T00003 owner to Ivy Chung, due date Apr 12. Mei can you make sure this gets into the plan?",C00011
+C00013,PRJ001,CH-PRJ001-BIM,2026-04-08T10:52:00,Mei Rahman,channel,On it. Will update the tracker now.,C00012
+C00014,PRJ001,CH-PRJ001-General,2026-04-09T14:00:00,Maya Wong,channel,"Lina Ong — just checking in. You've got T00007 Green Mark, T00008 Energy model, T00056 Embodied carbon all blocked or overdue. That's a lot. What's the status?",
+C00015,PRJ001,CH-PRJ001-General,2026-04-09T14:18:00,Lina Ong,channel,Yeah it's piling up. T00007 and T00056 are waiting on client data — nothing I can do until we get the building specs from them. T00008 I can progress but I need the site levels from Farah first.,C00014
+C00016,PRJ001,CH-PRJ001-General,2026-04-09T14:25:00,Maya Wong,channel,"OK so T00007 and T00056 stay blocked for now — we'll log that as client dependency. T00008 depends on T00004, so that's also on hold. Let's not push the due dates yet but flag the risk.",C00015
+C00017,PRJ001,CH-PRJ001-General,2026-04-09T14:30:00,Lina Ong,channel,Agreed. One more thing — can someone pick up T00005 Material declarations? I can't take another task this week.,C00016
+C00018,PRJ001,CH-PRJ001-General,2026-04-09T14:45:00,Aisha Kaur,channel,I can take T00005 if the due date gets pushed to Apr 10. Apr 6 is not realistic given my current load too.,C00017
+C00019,PRJ001,CH-PRJ001-General,2026-04-09T14:50:00,Maya Wong,channel,"Approved. T00005 reassigned to Aisha Kaur, new due date Apr 10.",C00018
+C00020,PRJ001,CH-PRJ001-General,2026-04-10T09:00:00,Grace Santos,channel,Reminder — T00001 Weekly report was due Apr 3 and still showing Not started. Aisha Kaur this was assigned to you. What's the hold up?,
+C00021,PRJ001,CH-PRJ001-General,2026-04-10T09:22:00,Aisha Kaur,channel,"Sorry Grace, it slipped with the other blockers this week. I'll have it done by EOD today.",C00020
+C00022,PRJ001,CH-PRJ001-General,2026-04-10T09:25:00,Grace Santos,channel,"Thanks. Once done please share in this channel and I'll update the action log. Status should move to In progress now, Done by EOD.",C00021
+C00023,PRJ002,CH-PRJ002-General,2026-04-06T11:00:00,Sofia Ong,channel,"T00074 Clash resolution — due Apr 21. Just checking, is this still with me? I haven't been briefed on the clash report yet.",
+C00024,PRJ002,CH-PRJ002-General,2026-04-06T11:15:00,Ivy Santos,channel,"The clash report is still being finalised by the BIM team. Sofia, I'd say you won't have it before Apr 14. Realistically Apr 21 is tight.",C00023
+C00025,PRJ002,CH-PRJ002-General,2026-04-06T11:20:00,Maya Wong,channel,"Let's push T00074 to Apr 28. Sofia stays as owner. Ivy, can you confirm when the clash report will be ready?",C00024
+C00026,PRJ002,CH-PRJ002-General,2026-04-06T11:35:00,Ivy Santos,channel,I can have the clash report ready Apr 15 if Lina Singh sends the updated MEP model by Apr 12.,C00025
+C00027,PRJ002,CH-PRJ002-General,2026-04-06T11:40:00,Lina Singh,channel,Apr 12 is doable. I'll flag if anything changes.,C00026
+C00028,PRJ002,CH-PRJ002-General,2026-04-06T11:42:00,Maya Wong,channel,Great. T00074 due date updated to Apr 28. Dependencies: MEP model by Apr 12 (Lina Singh) → clash report Apr 15 (Ivy Santos) → resolution Apr 28 (Sofia Ong).,C00027
+C00029,PRJ002,CH-PRJ002-Design,2026-04-07T15:00:00,Maya Wong,channel,T00072 Plantroom layout — Maya can you give us a quick status? Client is asking for an update.,
+C00030,PRJ002,CH-PRJ002-Design,2026-04-07T15:12:00,Maya Wong,channel,75% done. Main issue is we've been asked to include an additional AHU room that wasn't in scope. Do we log this as a variation?,C00029
+C00031,PRJ002,CH-PRJ002-Design,2026-04-07T15:20:00,Grace Santos,channel,Yes this needs to go through variation register. Lina Tan can you raise it? Also flag in the RAID log as a scope addition.,C00030
+C00032,PRJ002,CH-PRJ002-Design,2026-04-07T15:28:00,Lina Tan,channel,"I'll raise the variation today. Maya, the additional AHU room — is it a new task or extension of T00072?",C00031
+C00033,PRJ002,CH-PRJ002-Design,2026-04-07T15:35:00,Maya Wong,channel,It should be a new task. T00072 stays as is. The AHU room is additional scope — probably 3 days of work minimum.,C00032
+C00034,PRJ002,CH-PRJ002-Design,2026-04-07T15:40:00,Grace Santos,channel,"Agreed. Create a new task: AHU room design, owner Maya Wong, due Apr 25, linked to T00072 as successor.",C00033
+C00035,PRJ002,CH-PRJ002-General,2026-04-09T08:30:00,Grace Santos,channel,T00073 Action log hygiene is showing In progress since Mar 22. Grace Santos this is yours — any blockers?,
+C00036,PRJ002,CH-PRJ002-General,2026-04-09T08:45:00,Grace Santos,channel,"No blockers, just been deprioritised. I'll close it out today. Should be Done by EOD.",C00035
+C00037,PRJ003,CH-PRJ003-Design,2026-04-08T09:00:00,Anika Chen,channel,Bit confused — T00141 Riser strategy shows Ivy Santos as owner but T00145 Riser strategy shows Rina Ali. Are these the same task or different packages?,
+C00038,PRJ003,CH-PRJ003-Design,2026-04-08T09:12:00,Chloe Lee,channel,"Different packages — T00141 is Package B North, T00145 is Package B South. They should have different owners. But the task titles need updating to avoid confusion.",C00037
+C00039,PRJ003,CH-PRJ003-Design,2026-04-08T09:18:00,Ivy Santos,channel,Confirmed T00141 is mine — Package B North. Rina has the south. We should also align the due dates — currently T00141 is Mar 22 which is already passed.,C00038
+C00040,PRJ003,CH-PRJ003-Design,2026-04-08T09:25:00,Chloe Lee,channel,T00141 due date to be updated to Apr 18. T00145 stays Apr 26. Ivy can you also update the task title to 'Riser strategy - Package B North'?,C00039
+C00041,PRJ003,CH-PRJ003-Design,2026-04-08T09:28:00,Ivy Santos,channel,Will do.,C00040
+C00042,PRJ003,CH-PRJ003-General,2026-04-10T10:00:00,Lina Singh,channel,T00142 Material declarations — client just added 3 more product categories to the schedule. This is going to push my Apr 4 deadline. I need at least until Apr 18.,
+C00043,PRJ003,CH-PRJ003-General,2026-04-10T10:15:00,Chloe Lee,channel,Noted Lina. Can you document what was added so we can raise a scope variation? This is the second addition this month.,C00042
+C00044,PRJ003,CH-PRJ003-General,2026-04-10T10:20:00,Lina Singh,channel,"I'll send a summary by EOD. The additions are: acoustic panels, raised flooring systems, and facade glazing specs.",C00043
+C00045,PRJ003,CH-PRJ003-General,2026-04-10T10:25:00,Chloe Lee,channel,"Thanks. T00142 due date pushed to Apr 18, owner stays Lina Singh. Scope variation to be raised by Lina today.",C00044
+C00046,PRJ003,CH-PRJ003-Civil,2026-04-11T14:00:00,Chloe Ng,channel,"T00143 Drainage concept — still Not started, due Apr 9. I've been waiting on the survey data from Farah. Farah, any update?",
+C00047,PRJ003,CH-PRJ003-Civil,2026-04-11T14:18:00,Farah Singh,channel,The survey data is ready — I sent it to the wrong channel. Uploading now. You should have everything you need.,C00046
+C00048,PRJ003,CH-PRJ003-Civil,2026-04-11T14:22:00,Chloe Ng,channel,Got it thanks. I can start now. Realistically I need until Apr 16. Can we update the due date?,C00047
+C00049,PRJ003,CH-PRJ003-Civil,2026-04-11T14:25:00,Chloe Lee,channel,"Apr 16 approved. T00143 status to In progress, due date Apr 16, owner Chloe Ng.",C00048
+C00050,PRJ004,CH-PRJ004-BIM,2026-04-07T09:00:00,Chloe Lee,channel,T00212 BIM execution plan — I'm going to need to push this to May 5. We've had a resource gap this week and I'm also covering PRJ001 model federation.,
+C00051,PRJ004,CH-PRJ004-BIM,2026-04-07T09:15:00,Anika Chen,channel,Chloe that's going to cascade. Our 4D link check T00213 depends on the BIM execution plan being finalised. If you push to May 5 I can't start until May 8 at earliest.,C00050
+C00052,PRJ004,CH-PRJ004-BIM,2026-04-07T09:22:00,Chloe Lee,channel,"I know, sorry. Is there anything in T00212 that Mei can take off my plate? The model standards section is mostly template work.",C00051
+C00053,PRJ004,CH-PRJ004-BIM,2026-04-07T09:35:00,Mei Rahman,channel,I can take the model standards section. That's probably 30% of the work. Would that get us back to Apr 28?,C00052
+C00054,PRJ004,CH-PRJ004-BIM,2026-04-07T09:40:00,Chloe Lee,channel,"Yes Apr 28 is achievable if Mei takes model standards. Owner stays Chloe Lee, Mei Rahman as contributor, new due date Apr 28.",C00053
+C00055,PRJ004,CH-PRJ004-BIM,2026-04-07T09:42:00,Anika Chen,channel,OK so T00213 4D link check moves to May 2 then. I'll update my schedule accordingly.,C00054
+C00056,PRJ004,CH-PRJ004-MEP,2026-04-09T11:00:00,Rina Ali,channel,"Just noticed T00214 MEP loads is Not started and was due Mar 16 — that's almost 3 weeks overdue. Anika, this is yours?",
+C00057,PRJ004,CH-PRJ004-MEP,2026-04-09T11:20:00,Anika Chen,channel,Yes that's mine. Completely missed it — it got buried after the PRJ001 handover. I can start immediately. Realistic completion is Apr 16.,C00056
+C00058,PRJ004,CH-PRJ004-MEP,2026-04-09T11:25:00,Rina Ali,channel,Please flag this in the next PM report. This has been sitting overdue for weeks without anyone picking it up.,C00057
+C00059,PRJ004,CH-PRJ004-MEP,2026-04-09T11:28:00,Anika Chen,channel,"Acknowledged. T00214 status to In progress, due date Apr 16. I'll add a note to the PM report.",C00058
+C00060,PRJ004,CH-PRJ004-General,2026-04-10T16:00:00,Grace Santos,channel,T00215 Action log hygiene — this is showing as mine (Grace Santos) but I'm already managing the same task for PRJ001 and PRJ002. Can someone in the PRJ004 team take this?,
+C00061,PRJ004,CH-PRJ004-General,2026-04-10T16:15:00,Rina Ali,channel,I can take T00215. My plate is a bit lighter this week. Due date stays Apr 4?,C00060
+C00062,PRJ004,CH-PRJ004-General,2026-04-10T16:18:00,Grace Santos,channel,"Apr 4 already passed — let's say Apr 14. T00215 reassigned to Rina Ali, due Apr 14.",C00061
+C00063,PRJ004,CH-PRJ004-General,2026-04-10T16:20:00,Rina Ali,channel,Done. I'll start on it tomorrow.,C00062
+C00064,PRJ004,CH-PRJ004-Civil,2026-04-11T08:00:00,Chloe Ng,channel,"T00211 Site levels — I'm about 60% done, on track for Apr 3 deadline... wait that's already passed. When did this slip?",
+C00065,PRJ004,CH-PRJ004-Civil,2026-04-11T08:20:00,Mei Rahman,channel,"The deadline was Apr 3 — it's been overdue since Monday. Chloe, what do you need to close this out?",C00064
+C00066,PRJ004,CH-PRJ004-Civil,2026-04-11T08:28:00,Chloe Ng,channel,Just time. No blockers. I can finish by Apr 13 if I focus on it today and tomorrow.,C00065
+C00067,PRJ004,CH-PRJ004-Civil,2026-04-11T08:30:00,Mei Rahman,channel,"Apr 13 is fine. T00211 due date updated to Apr 13, status stays In progress.",C00066
+C00068,PRJ001,CH-PRJ001-General,2026-04-12T09:00:00,Maya Wong,channel,"@everyone — Ivy Chung has T00003 Model federation (PRJ001 Apr 12), T00002 is Ivy Santos not Ivy Chung but worth noting we have two Ivys. Ivy Chung also supporting PRJ004. Is the workload manageable?",
+C00069,PRJ001,CH-PRJ001-General,2026-04-12T09:15:00,Ivy Chung,channel,"This week is very full. T00003 is my priority today. PRJ004 support is just review, not heavy. Should be fine but I'll flag if it becomes an issue.",C00068
+C00070,PRJ001,CH-PRJ001-General,2026-04-12T09:20:00,Chloe Lee,channel,Good to know. Let's keep an eye on it — Ivy Chung is on 3 tasks across 2 projects this week. If T00003 slips we'll need to reassign something.,C00069
